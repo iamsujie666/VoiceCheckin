@@ -1,0 +1,7 @@
+{
+  "name": "VoiceCheckin MVP V0.09 尝试搞定浏览器兼容",
+  "description": "用声音签到，剩下的交给AI",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
